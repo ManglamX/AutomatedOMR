@@ -1,0 +1,131 @@
+{
+  "image_path": "Set A\\Img1.jpeg",
+  "bubbles_detected": 105,
+  "bubbles_filled": 69,
+  "bubbles_unfilled": 36,
+  "detected_answers": {
+    "Mathematics": [
+      "A",
+      "C",
+      "A",
+      "A",
+      "B",
+      "A",
+      "C",
+      "A",
+      "C",
+      "C",
+      "C",
+      "A",
+      "D",
+      "B",
+      "D",
+      "B",
+      "A",
+      "C",
+      "A",
+      "D"
+    ],
+    "Physics": [
+      "C",
+      "D",
+      "B",
+      "D",
+      "A",
+      "A"
+    ]
+  },
+  "scoring_results": {
+    "subjects": {
+      "Mathematics": {
+        "score": 6,
+        "total_questions": 20,
+        "correct": 6,
+        "incorrect": 14,
+        "unanswered": 0,
+        "percentage": 30.0,
+        "confidence": 0.3,
+        "answer_key": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "A",
+          "B",
+          "C",
+          "D",
+          "A",
+          "B",
+          "C",
+          "D",
+          "A",
+          "B",
+          "C",
+          "D",
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "detected_answers": [
+          "A",
+          "C",
+          "A",
+          "A",
+          "B",
+          "A",
+          "C",
+          "A",
+          "C",
+          "C",
+          "C",
+          "A",
+          "D",
+          "B",
+          "D",
+          "B",
+          "A",
+          "C",
+          "A",
+          "D"
+        ]
+      },
+      "Physics": {
+        "score": 2,
+        "total_questions": 6,
+        "correct": 2,
+        "incorrect": 4,
+        "unanswered": 0,
+        "percentage": 33.33333333333333,
+        "confidence": 0.3333333333333333,
+        "answer_key": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "detected_answers": [
+          "C",
+          "D",
+          "B",
+          "D",
+          "A",
+          "A"
+        ]
+      }
+    },
+    "total_score": 8,
+    "total_questions": 26,
+    "correct_answers": 8,
+    "incorrect_answers": 18,
+    "unanswered": 0,
+    "confidence_scores": {
+      "Mathematics": 0.3,
+      "Physics": 0.3333333333333333
+    },
+    "errors": [],
+    "percentage": 30.76923076923077
+  }
+}
